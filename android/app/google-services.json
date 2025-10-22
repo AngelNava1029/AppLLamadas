@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "323707630249",
+    "project_id": "flutterappllamadas",
+    "storage_bucket": "flutterappllamadas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323707630249:android:596edac897a0463915afb8",
+        "android_client_info": {
+          "package_name": "com.example.appllamadas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7HGG3_l7UMcmzuHyrD4ZOl2I_6uc0CQU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
