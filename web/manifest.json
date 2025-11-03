@@ -1,6 +1,6 @@
 {
-    "name": "appllamadas",
-    "short_name": "appllamadas",
+    "name": "simulador_de_llamadas",
+    "short_name": "simulador_de_llamadas",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
