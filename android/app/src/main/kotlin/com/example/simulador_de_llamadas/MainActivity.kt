@@ -1,4 +1,4 @@
-package com.example.appllamadas
+package com.example.simulador_de_llamadas
 
 import io.flutter.embedding.android.FlutterActivity
 

@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
-            VALUE "FileDescription", "appllamadas" "\0"
+            VALUE "FileDescription", "simulador_de_llamadas" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "appllamadas" "\0"
+            VALUE "InternalName", "simulador_de_llamadas" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2025 com.example. All rights reserved." "\0"
-            VALUE "OriginalFilename", "appllamadas.exe" "\0"
-            VALUE "ProductName", "appllamadas" "\0"
+            VALUE "OriginalFilename", "simulador_de_llamadas.exe" "\0"
+            VALUE "ProductName", "simulador_de_llamadas" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

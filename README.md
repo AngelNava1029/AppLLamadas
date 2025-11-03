@@ -1,17 +1,11 @@
-# appllamadas
+Proyecto: Simulador de Llamadas
+Estructura: login/registro (SQLite) + simulador de llamadas (notificaciones, timbre, vibración, pantalla de llamada)
 
-A new Flutter project.
+Instrucciones rápidas:
+1. Copia esta carpeta en tu workspace de Flutter.
+2. Ejecuta 'flutter pub get'.
+3. Conecta un emulador o dispositivo Android y ejecuta 'flutter run'.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# AppLLamadas
+Notas:
+- La app usa awesome_notifications; en Android puede requerir permisos para mostrar notificaciones a pantalla completa.
+- Assets incluidos: avatar.png y call_tone.wav (30Hz sine short tone).
